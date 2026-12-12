@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumière Jewels | Necklace Collection</title>
+    <link rel="stylesheet" href="styleS.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">LUMIÈRE <span>JEWELS</span></div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#collection">Collection</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button class="cart-btn" onclick="showCart()">
+            🛍 Cart (<span id="cart-count">0</span>)
+        </button>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p>TIMELESS BEAUTY, ETERNAL STYLE</p>
+            <h1>Elegance Around<br>Your Neck</h1>
+            <p>Discover our exclusive handmade necklace collection.</p>
+            <a href="#collection" class="shop-btn">Explore Collection</a>
+        </div>
+    </section>
+
+    <section class="collection" id="collection">
+        <h2>Our Necklace Collection</h2>
+        <p class="subtitle">Jewellery that tells your story</p>
+
+        <div class="filters">
+            <button onclick="filterProducts('all')">All</button>
+            <button onclick="filterProducts('gold')">Gold</button>
+            <button onclick="filterProducts('pearl')">Pearl</button>
+            <button onclick="filterProducts('diamond')">Diamond</button>
+        </div>
+
+        <div class="products" id="product-list"></div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Lumière Jewels</h2>
+        <p>
+            We believe every necklace tells a beautiful story.
+            Our collection combines traditional craftsmanship
+            with modern elegance to make every moment special.
+        </p>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: hello@lumierejewels.com</p>
+        <p>Instagram: @lumierejewels</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Lumière Jewels. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
